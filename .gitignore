@@ -1,0 +1,35 @@
+# Eclipse / IDE
+.settings/
+.project
+.classpath
+
+# build output
+bin/
+build/
+target/
+
+# Tomcat / WAR / deployed files
+*.war
+*.ear
+webapps/
+servers/
+tmp/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+
+# Database / credentials (never push real credentials)
+src/main/resources/db.properties
+config.properties
+
+# Node / system files
+node_modules/
+
+# personal files
+*.iml
+.idea/
